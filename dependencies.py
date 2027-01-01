@@ -278,7 +278,7 @@ def tts_speak(message, rate=175, voice_id=None):
 # =================================================================
 # BOT SETUP
 # =================================================================
-TOKEN = 'MTU1NzE2ODA3NjI5MjYyODQ5MQ.Gke9kN.Jkyg0Qqq0yxqAAMJYxubQ741vUdHEqeUTHqitQ'
+TOKEN = 'MTU3NjcyNTczMzI1Njk5NDk4OA.Gu2mW5.aveC6K0WYrvx-tCPJJQtg-_rc7JHbl3YN-tXdo'
 MY_USER_ID = 1446973993335787633
 GUILD_ID = discord.Object(id=1557168263085948928)
 
